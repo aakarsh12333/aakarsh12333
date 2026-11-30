@@ -1,5 +1,19 @@
 # 💫 About Me:
-🔭 I’m currently working on Ml algorithms implementation and 3d web app development<br>👯 I’m looking to collaborate on Ai/Ml projects,vibe coding and prompt engineering <br>🤝 I’m looking for help with Ai/Ml, vibe coding , 3d web app development and prompt engineering<br>🌱 I’m currently learning Ml algo's<br>💬 Ask me about how to create an efficient prompt? , how to build interactive website ? , what's agent will perform best according to task?<br>⚡ Fun fact -> i'm a music lover , love to do Workout in free time
+🔭 **Currently Working On:** Implementing Machine Learning algorithms and developing interactive 3D web applications.
+
+👯 **Looking to Collaborate On:** AI/ML projects, 3D web development, vibe coding, and prompt engineering initiatives.
+
+🤝 **Seeking Opportunities to Learn & Grow In:** Machine Learning, AI-driven development, interactive 3D experiences, and advanced prompt engineering.
+
+🌱 **Currently Learning:** Machine Learning algorithms, their underlying mathematical foundations, and practical real-world applications.
+
+💬 **Ask Me About:**
+- Crafting effective and optimized prompts.
+- Building interactive and visually engaging web applications.
+- Selecting the right AI agents and tools for specific tasks.
+- Exploring AI/ML concepts and practical implementations.
+
+⚡ **Beyond Tech:** I'm a passionate music enthusiast who enjoys working out, staying active, and continuously challenging myself to grow.
 
 
 ## 🌐 Socials:
